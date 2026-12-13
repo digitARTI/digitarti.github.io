@@ -96,4 +96,4 @@ python3 lavoro/modelli_post.py prima-dopo <progetto> "titolo" prima.png dopo.png
 - Usare il viola, o sfumature e gradienti al posto dei tre RGB pieni.
 - Usare immagini con filigrana o con licenza non commerciale.
 - Pubblicare una nuova versione del simbolo senza averla prima mostrata a Sandro.
-- Pubblicare le foto di riferimento (tatuaggio, biglietto): restano in `riferimenti/`, solo in questo repo locale.
+- Pubblicare le foto di riferimento private: restano in `riferimenti/`, solo in questo repo locale.
