@@ -4,7 +4,7 @@ Approvata da Sandro il 13 dicembre 2026. Questo documento è il riferimento per 
 
 ## Il concetto
 
-digitARTI è lo showroom di un artigiano digitale che crea soluzioni su misura, oggi con l'aiuto dell'AI. L'AI è lo strumento, non il soggetto: niente estetica da "startup AI" (gradienti, robot, scintille).
+digitARTI raccoglie i progetti di un artigiano digitale che crea soluzioni su misura, oggi con l'aiuto dell'AI. L'AI è lo strumento, non il soggetto: niente estetica da "startup AI" (gradienti, robot, scintille).
 
 Il simbolo è una tavolozza col pennello disposti come il **tasto di accensione I/O**: il pennello è la I (o l'1), la tavolozza è la O (o lo 0). Input/output, 1 e 0: la materia dell'informatica diventa lo strumento del pittore.
 
@@ -62,12 +62,33 @@ Il magenta del blu resta basso perché il blu non vada verso il viola (il difett
 ## Caratteri
 
 - **Titoli e marchio:** Comfortaa (pesi 300-500).
-- **Testi:** Atkinson Hyperlegible Next, progettato per la leggibilità con la vista bassa: coerente con lo showroom e i suoi strumenti per l'accessibilità.
+- **Testi:** Atkinson Hyperlegible Next, progettato per la leggibilità con la vista bassa: coerente con i progetti per l'accessibilità.
 - Entrambi con licenza SIL OFL, file in `font/`. Atkinson non ha il carattere freccia "→": usare un'icona.
 
 ## Voce
 
-Tecnica e contemporanea, in prima persona col nome ("Sono Sandro…") sotto il marchio digitARTI. Frasi brevi e concrete: cosa fa il progetto, per chi, con quale stack. Niente tono romantico o narrativo, niente metafore di bottega nei testi (il concetto di artigiano vive nel simbolo, non nella copy). È uno showroom: niente pagina servizi né preventivi.
+Tecnica e contemporanea, in prima persona col nome ("Sono Sandro…") sotto il marchio digitARTI. Frasi brevi e concrete: cosa fa il progetto, per chi, con quale stack. Niente tono romantico o narrativo, niente metafore di bottega nei testi (il concetto di artigiano vive nel simbolo, non nella copy). I progetti si mostrano, non si vendono: niente pagina servizi né preventivi. La firma è "Un progetto digitARTI" ("A digitARTI project"); "showroom" non si usa nei testi.
+
+## Identità dei progetti
+
+Ogni progetto ha una sua identità (icona, colori, intestazione del README) e la firma digitARTI comune:
+
+- **Icona propria.** Dove manca la si genera con un modello esterno e la si ricostruisce in vettoriale (`lavoro/loghi_progetti.py`, file in `export/progetti/`). Copie per le anteprime in `lavoro/progetti/icone/`.
+- **Colore d'area** negli schizzi: blu agenti e tooling, verde accessibilità, rosso utility.
+- **README:** intestazione del progetto, glancecard sotto l'intestazione (workflow `glancecard.yml` nel repo, ramo `glancecard`, come Grillo) e in fondo il piè di pagina con il logo digitARTI chiaro/scuro e "Un progetto digitARTI. Human in the loop, agents in the build."
+- **Anteprima social** 1280×640 (`lavoro/anteprime_repo.py`, file in `export/repo/`), caricata a mano da Settings > Social preview.
+
+## Immagini per i post
+
+1600×900 (16:9: Bluesky e Mastodon non le ritagliano), generate da `lavoro/modelli_post.py` in `export/post/`. Da `docs/brand`:
+
+```bash
+python3 lavoro/modelli_post.py versione <progetto> <versione> "novità 1" "novità 2"
+python3 lavoro/modelli_post.py nuovo <progetto> "cosa fa, in una riga"
+python3 lavoro/modelli_post.py prima-dopo <progetto> "titolo" prima.png dopo.png
+```
+
+`--scuro` per il fondo scuro. `<progetto>` è il nome dell'icona in `lavoro/progetti/icone/` (es. `grillo`, `websearch-mcp`); un progetto nuovo va aggiunto ad `AREA` e `NOMI` nello script. Le novità stanno in poche righe brevi: il resto va nel testo del post, insieme al testo alternativo dell'immagine.
 
 ## Cosa non fare
 
