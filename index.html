@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>digitARTI: software su misura, costruito con agenti AI</title>
+  <meta name="description" content="Strumenti open source di Sandro, sviluppatore a Modena: agenti AI, accessibilità e utility.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/favicon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitarti.github.io/">
+  <meta property="og:title" content="digitARTI">
+  <meta property="og:description" content="Software su misura, costruito con agenti AI.">
+  <meta property="og:image" content="https://digitarti.github.io/assets/brand/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo di digitARTI con schizzi di colore rosso, verde e blu, e la frase: software su misura, costruito con agenti AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#catalogo">Vai ai progetti</a>
+
+  <header class="hero">
+    <img class="hero__schizzi" src="/assets/brand/schizzi-hero.svg" alt="">
+    <a class="marchio" href="/" aria-label="digitARTI, pagina iniziale">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="/assets/brand/logo-orizzontale-negativo.svg">
+        <img src="/assets/brand/logo-orizzontale.svg" alt="digitARTI" width="320" height="124">
+      </picture>
+    </a>
+    <h1>Software su misura, costruito con agenti AI.</h1>
+    <p class="intro">Sono Sandro. Con digitARTI sviluppo strumenti open source per tre aree: agenti AI, accessibilità e utility. Il codice è tutto su GitHub.</p>
+  </header>
+
+  <main id="catalogo">
+    <section class="area area--blu" aria-labelledby="agenti">
+      <h2 id="agenti">Agenti AI e tooling</h2>
+      <ul class="progetti">
+        <li>
+          <h3><a href="https://github.com/digitARTI/turnlink">turnlink</a></h3>
+          <p>Messaggistica tra coding agent (OpenCode, Codex, Claude Code) su più host. Sveglia le sessioni inattive quando arriva un messaggio.</p>
+          <p class="stack">JavaScript</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/digitARTI/websearch-mcp">websearch-mcp</a></h3>
+          <p>Server MCP di ricerca web self-hosted su SearXNG. Restituisce risultati ordinati e il testo pulito delle pagine, senza LLM né API a pagamento.</p>
+          <p class="stack">Python, licenza MIT</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/svitaTLCO/codecraft-skills">codecraft-skills</a></h3>
+          <p>Agent skill con 66 refactoring e 22 design pattern, che l'agente rileva da solo quando servono.</p>
+          <p class="stack">Python</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/svitaTLCO/agent-workshop">agent-workshop</a></h3>
+          <p>Porta un coding agent in un progetto esistente, con quality gate e budget di token.</p>
+          <p class="stack">Shell</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/svitaTLCO/jev-skill">jev-skill</a></h3>
+          <p>Ricerca e skill per orchestrare swarm di modelli locali (SLM).</p>
+          <p class="stack">Python</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="area area--verde" aria-labelledby="accessibilita">
+      <h2 id="accessibilita">Accessibilità</h2>
+      <ul class="progetti">
+        <li>
+          <h3><a href="https://github.com/digitARTI/Grillo">Grillo</a></h3>
+          <p>Screen reader e assistente vocale per Windows.</p>
+          <p class="stack">Python, licenza GPL-3.0</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/digitARTI/Arnia">Arnia</a></h3>
+          <p>Builder di agenti AI da template o collegando moduli, usabile per intero con lo screen reader. Per macOS e Windows.</p>
+          <p class="stack">TypeScript</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="area area--rosso" aria-labelledby="utility">
+      <h2 id="utility">Utility</h2>
+      <ul class="progetti">
+        <li>
+          <h3><a href="https://github.com/digitARTI/touchbridge">touchbridge</a></h3>
+          <p>Trasforma un tablet o un telefono in un controller per macOS e Windows sulla rete di casa: mouse, tastiera e 50 widget.</p>
+          <p class="stack">Python, licenza MIT</p>
+        </li>
+        <li>
+          <h3><a href="https://github.com/svitaTLCO/tassello">Tassello</a></h3>
+          <p>Strumenti per documenti, calcoli, impaginazione, foto, audio e video. Ognuno è un singolo file HTML, senza installazione.</p>
+          <p class="stack">HTML</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="in-arrivo" aria-labelledby="arrivo">
+      <h2 id="arrivo">In arrivo</h2>
+      <p>App iOS in attesa di pubblicazione sull'App Store: BauInspector, PizzHub e Inventario.</p>
+    </section>
+
+    <section class="chi" aria-labelledby="chi-sono">
+      <h2 id="chi-sono">Chi sono</h2>
+      <p>Sono Sandro, sviluppatore a Modena. digitARTI è il marchio con cui pubblico il mio software open source.</p>
+      <p>Scrivo codice insieme ad agenti di programmazione: io definisco cosa serve e controllo il risultato, gli agenti accelerano il resto. Per segnalare un problema o proporre un'idea, apri una issue nel repository del progetto.</p>
+    </section>
+  </main>
+
+  <footer class="piede">
+    <img src="/assets/brand/simbolo-v2.svg" alt="" width="40" height="40" class="piede__simbolo">
+    <p>digitARTI, Modena. Codice su <a href="https://github.com/digitARTI">github.com/digitARTI</a>.</p>
+  </footer>
+</body>
+</html>
