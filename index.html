@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Generata da strumenti/genera.py: le modifiche si fanno li'. -->
 <html lang="it">
 <head>
   <meta charset="utf-8">
@@ -8,116 +9,153 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#161616" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://digitarti.github.io/">
+  <link rel="alternate" hreflang="it" href="https://digitarti.github.io/">
+  <link rel="alternate" hreflang="en" href="https://digitarti.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://digitarti.github.io/en/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="me" href="https://mastodon.social/@digitarti">
   <link rel="apple-touch-icon" href="/favicon-180.png">
+  <link rel="me" href="https://mastodon.social/@digitarti">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://digitarti.github.io/">
-  <meta property="og:title" content="digitARTI">
-  <meta property="og:description" content="Tool open source, con un'attenzione particolare all'accessibilità.">
+  <meta property="og:title" content="digitARTI: tool open source e accessibilità">
+  <meta property="og:description" content="Tool open source di Sandro, sviluppatore a Modena: accessibilità, strumenti per sviluppatori e utility.">
   <meta property="og:image" content="https://digitarti.github.io/assets/brand/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Logo di digitARTI con schizzi di colore rosso, verde e blu, e la frase: tool open source e accessibilità">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="/assets/fonts/AtkinsonHyperlegibleNext.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="/assets/css/site.css">
+  <script src="/assets/js/prova.js" defer></script>
 </head>
-<body>
-  <a class="skip" href="#catalogo">Vai ai progetti</a>
-
-  <header class="hero">
-    <img class="hero__schizzi" src="/assets/brand/schizzi-hero.svg" alt="">
+<body class="home">
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="testata">
     <a class="marchio" href="/" aria-label="digitARTI, pagina iniziale">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="/assets/brand/logo-orizzontale-negativo.svg">
-        <img src="/assets/brand/logo-orizzontale.svg" alt="digitARTI" width="320" height="124">
+        <img src="/assets/brand/logo-orizzontale.svg" alt="" width="320" height="124">
       </picture>
     </a>
-    <h1>Tool open source e accessibilità.</h1>
-    <p class="intro">Sono Sandro. Con digitARTI sviluppo tool open source in tre aree: accessibilità, strumenti per sviluppatori e utility. Il codice è tutto su GitHub.</p>
+    <nav aria-label="Navigazione"><ul><li><a href="/#progetti">Progetti</a></li><li><a href="/grillo/">Grillo</a></li><li><a href="/#versioni">Versioni</a></li><li><a href="/#chi-sono">Chi sono</a></li><li><a href="/en/" hreflang="en" lang="en">English</a></li></ul></nav>
   </header>
-
-  <main id="catalogo">
-    <section class="area area--verde" aria-labelledby="accessibilita">
-      <h2 id="accessibilita">Accessibilità</h2>
-      <ul class="progetti">
-        <li>
-          <h3><a href="https://github.com/digitARTI/Grillo">Grillo</a></h3>
-          <p>Screen reader e assistente vocale per Windows.</p>
-          <p class="stack">Python, licenza GPL-3.0</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/digitARTI/Arnia">Arnia</a></h3>
-          <p>Builder di agenti AI da template o collegando moduli, usabile per intero con lo screen reader. Per macOS e Windows.</p>
-          <p class="stack">TypeScript</p>
-        </li>
-      </ul>
+  <main id="contenuto">
+    <section class="apertura">
+      <img class="apertura__schizzi" src="/assets/brand/schizzi-apertura.svg" alt="">
+      <h1>Tool open source e accessibilità.</h1>
+      <p class="intro">Sono Sandro. Sviluppo uno screen reader per Windows, strumenti per chi programma e utility di tutti i giorni. Il codice è pubblico su GitHub.</p>
+      <div class="prova" hidden>
+        <button type="button" class="tasto" data-prova>Naviga come chi usa uno screen reader</button>
+        <p>Ti sposti un elemento alla volta e leggi quello che sente chi non vede lo schermo.</p>
+      </div>
     </section>
 
-    <section class="area area--blu" aria-labelledby="sviluppatori">
-      <h2 id="sviluppatori">Strumenti per sviluppatori</h2>
+    <div id="progetti">
+    <section class="area area--verde" aria-labelledby="accessibilita">
+      <h2 id="accessibilita">Accessibilità</h2>
+      <div class="primo">
+        <img src="/assets/progetti/grillo.png" alt="" width="128" height="128">
+        <div>
+          <h3><a href="/grillo/">Grillo</a></h3>
+          <p class="primo__sotto">Lettore di schermo e assistente vocale per Windows, in un'applicazione sola.</p>
+          <p>Il lettore dice dove ti trovi mentre ti sposti con la tastiera e legge finestre, documenti e pagine web. L'assistente apre programmi, cerca file e descrive la schermata quando glielo chiedi a voce.</p>
+          <p class="azioni"><a class="tasto" href="/grillo/">Scopri Grillo</a> <a href="https://github.com/digitARTI/Grillo/releases/latest">Scarica Grillo</a></p>
+        </div>
+      </div>
       <ul class="progetti">
-        <li>
-          <h3><a href="https://github.com/digitARTI/turnlink">turnlink</a></h3>
-          <p>Messaggistica tra coding agent (OpenCode, Codex, Claude Code) su più host. Sveglia le sessioni inattive quando arriva un messaggio.</p>
-          <p class="stack">JavaScript</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/digitARTI/websearch-mcp">websearch-mcp</a></h3>
-          <p>Server MCP di ricerca web self-hosted su SearXNG. Restituisce risultati ordinati e il testo pulito delle pagine, senza LLM né API a pagamento.</p>
-          <p class="stack">Python, licenza MIT</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/svitaTLCO/codecraft-skills">codecraft-skills</a></h3>
-          <p>Agent skill con 66 refactoring e 22 design pattern, che l'agente rileva da solo quando servono.</p>
-          <p class="stack">Python</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/svitaTLCO/agent-workshop">agent-workshop</a></h3>
-          <p>Porta un coding agent in un progetto esistente, con quality gate e budget di token.</p>
-          <p class="stack">Shell</p>
-        </li>
-        <li>
-          <h3><a href="https://github.com/svitaTLCO/jev-skill">jev-skill</a></h3>
-          <p>Ricerca e skill per orchestrare swarm di modelli locali (SLM).</p>
-          <p class="stack">Python</p>
+        <li class="progetto">
+          <img src="/assets/progetti/arnia.svg" alt="" width="72" height="72" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/digitARTI/Arnia">Arnia</a></h3>
+            <p>Costruisci un agente AI da un modello pronto o collegando moduli, tutto da tastiera e con lo screen reader. Per Windows e Mac.</p>
+            <p class="nota">TypeScript, in sviluppo</p>
+          </div>
         </li>
       </ul>
     </section>
 
     <section class="area area--rosso" aria-labelledby="utility">
       <h2 id="utility">Utility</h2>
-      <ul class="progetti">
-        <li>
-          <h3><a href="https://github.com/digitARTI/touchbridge">touchbridge</a></h3>
-          <p>Trasforma un tablet o un telefono in un controller per macOS e Windows sulla rete di casa: mouse, tastiera e 50 widget.</p>
-          <p class="stack">Python, licenza MIT</p>
+      <ul class="figure">
+        <li class="figura">
+          <img src="/assets/progetti/touchbridge.webp" alt="Touchbridge su un tablet e due telefoni: la dashboard con batteria, processore, orologio e meteo, il catalogo dei widget e i tasti multimediali." width="960" height="740" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/digitARTI/touchbridge">Touchbridge</a></h3>
+            <p>Un vecchio iPad, un telefono o un qualsiasi browser diventa il telecomando del tuo Mac o PC: mouse, tasti e 50 widget. Funziona nella rete di casa, senza account né cloud.</p>
+            <p class="nota">Python, licenza MIT</p>
+          </div>
         </li>
-        <li>
-          <h3><a href="https://github.com/svitaTLCO/tassello">Tassello</a></h3>
-          <p>Strumenti per documenti, calcoli, impaginazione, foto, audio e video. Ognuno è un singolo file HTML, senza installazione.</p>
-          <p class="stack">HTML</p>
+        <li class="figura">
+          <img src="/assets/progetti/tassello.webp" alt="Tassello mentre impagina un volantino: l'elenco delle pagine a sinistra, il foglio al centro, le misure a destra." width="1280" height="800" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/svitaTLCO/tassello">Tassello</a></h3>
+            <p>Documenti, calcoli, impaginazione, foto, audio e video. Ogni strumento è un solo file HTML: lo apri nel browser, senza installare niente.</p>
+            <p class="nota">HTML, licenza EUPL-1.2</p>
+          </div>
         </li>
       </ul>
     </section>
 
-    <section class="in-arrivo" aria-labelledby="arrivo">
-      <h2 id="arrivo">In arrivo</h2>
+    <section class="area area--blu" aria-labelledby="sviluppatori">
+      <h2 id="sviluppatori">Strumenti per sviluppatori</h2>
+      <ul class="progetti progetti--due">
+        <li class="progetto">
+          <img src="/assets/progetti/turnlink.svg" alt="" width="72" height="72" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/digitARTI/turnlink">turnlink</a></h3>
+            <p>Fa scambiare messaggi ai coding agent (OpenCode, Codex, Claude Code) su più computer, e sveglia le sessioni ferme quando ne arriva uno.</p>
+            <p class="nota">JavaScript</p>
+          </div>
+        </li>
+        <li class="progetto">
+          <img src="/assets/progetti/websearch-mcp.svg" alt="" width="72" height="72" loading="lazy">
+          <div>
+            <h3><a href="https://github.com/digitARTI/websearch-mcp">websearch-mcp</a></h3>
+            <p>Ricerca web per gli assistenti che usano MCP, sul tuo server. Dà risultati ordinati e il testo pulito delle pagine, senza API a pagamento.</p>
+            <p class="nota">Python, licenza MIT</p>
+          </div>
+        </li>
+      </ul>
+      <ul class="altri">
+        <li><h3><a href="https://github.com/svitaTLCO/codecraft-skills">codecraft-skills</a></h3> <p>66 refactoring e 22 design pattern come skill per coding agent.</p></li>
+        <li><h3><a href="https://github.com/svitaTLCO/agent-workshop">agent-workshop</a></h3> <p>Porta un coding agent in un progetto esistente, con controlli di qualità e un limite di token.</p></li>
+        <li><h3><a href="https://github.com/svitaTLCO/jev-skill">jev-skill</a></h3> <p>Ricerca e skill per coordinare gruppi di modelli locali piccoli.</p></li>
+      </ul>
+    </section>
+    </div>
+
+    <div class="coda">
+    <section aria-labelledby="versioni">
+      <h2 id="versioni">Ultime versioni</h2>
+      <ul class="versioni">
+        <li><a href="https://github.com/digitARTI/Grillo/releases/tag/v0.2.11">Grillo 0.2.11</a> <time datetime="2026-12-17">17 dicembre 2026</time></li>
+        <li><a href="https://github.com/svitaTLCO/tassello/releases/tag/v1.12.1">Tassello 1.12.1</a> <time datetime="2026-11-16">16 novembre 2026</time></li>
+      </ul>
+      <h2>In arrivo</h2>
       <p>App iOS in attesa di pubblicazione sull'App Store: BauInspector, PizzHub e Inventario.</p>
     </section>
-
-    <section class="chi" aria-labelledby="chi-sono">
+    <section aria-labelledby="chi-sono">
       <h2 id="chi-sono">Chi sono</h2>
-      <p>Sono Sandro, sviluppatore a Modena. digitARTI è il marchio con cui pubblico il mio software open source.</p>
-      <p>Per segnalare un problema o proporre un'idea, apri una issue nel repository del progetto.</p>
+      <p>Sono Sandro, sviluppatore a Modena. digitARTI è il marchio con cui pubblico il mio software open source.</p><p>Per segnalare un problema o proporre un'idea, apri una issue nel repository del progetto.</p>
     </section>
+    </div>
   </main>
-
   <footer class="piede">
-    <img src="/assets/brand/simbolo-v2.svg" alt="" width="40" height="40" class="piede__simbolo">
-    <p>digitARTI, Modena. Codice su <a href="https://github.com/digitARTI">github.com/digitARTI</a>, aggiornamenti su <a rel="me" href="https://mastodon.social/@digitarti">Mastodon</a>.</p>
+    <img src="/assets/brand/simbolo-v2.svg" alt="" width="48" height="48">
+    <p>digitARTI, Modena. Gli aggiornamenti sono su <a rel="me" href="https://mastodon.social/@digitarti">Mastodon</a> e <a rel="me" href="https://bsky.app/profile/digitarti.github.io">Bluesky</a>.</p>
   </footer>
+  <section class="barra" aria-label="Prova con screen reader" data-frasi="{&quot;titolo&quot;: &quot;titolo livello&quot;, &quot;link&quot;: &quot;collegamento&quot;, &quot;img&quot;: &quot;immagine&quot;, &quot;inizio&quot;: &quot;Premi H per il prossimo titolo, K per il prossimo collegamento.&quot;, &quot;fine&quot;: &quot;Non c&#x27;è altro in questa direzione.&quot;, &quot;senzavoce&quot;: &quot;Questo browser non ha una voce italiana sul dispositivo.&quot;}" hidden>
+    <p class="barra__frase" aria-hidden="true"></p>
+    <div class="barra__comandi">
+      <button type="button" data-vai="prima">Precedente</button>
+      <button type="button" data-vai="dopo">Successivo</button>
+      <button type="button" data-vai="titolo">Titolo</button>
+      <button type="button" data-vai="link">Collegamento</button>
+      <button type="button" data-voce aria-pressed="false">Voce</button>
+      <button type="button" data-esci>Esci</button>
+    </div>
+    <p class="barra__aiuto">H titolo, K collegamento, frecce su e giù un elemento alla volta, Maiuscolo per tornare indietro, Esc per uscire.</p>
+  </section>
 </body>
 </html>
