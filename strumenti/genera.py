@@ -89,6 +89,8 @@ T = {
         "g_stato_h": "A che punto è",
         "g_stato": "Grillo è in sviluppo. Lo proviamo io e, nell'uso reale, la redazione di Radio Risorse: sono tutti non vedenti, e gestiscono la radio e le loro attività quotidiane con lo screen reader. Altre prove così sono il contributo più utile: se qualcosa non va, aprimi una segnalazione.",
         "g_segnala": "Segnala un problema",
+        "g_sicurezza": "Leggi che cosa installa, che cosa esce dal PC e che cosa è stato provato",
+        "g_sicurezza_url": "https://github.com/digitARTI/Grillo/blob/main/docs/it/sicurezza-e-prove.md",
         "g_fa_h": "Che cosa fa",
         "g_fa": [("Legge lo schermo", "Finestre, pulsanti, campi e pagine web, mentre ti sposti con la tastiera. Fa l'eco di lettere e parole mentre scrivi e legge con l'OCR le scritte che il programma non comunica."),
                  ("Fa quello che chiedi a voce", "Apre programmi e cartelle, cerca file, imposta un timer, descrive la schermata. Prima di un'azione rischiosa, come inviare un messaggio, aspetta la tua conferma."),
@@ -148,6 +150,8 @@ T = {
         "g_stato_h": "Where it stands",
         "g_stato": "Grillo is in development. I test it, and so does the editorial team of Radio Risorse, in Italy, in real use: they are all blind, and run the radio and their daily activities with a screen reader. More testing like this is the most useful contribution: if something doesn't work, open an issue.",
         "g_segnala": "Report a problem",
+        "g_sicurezza": "Read what it installs, what leaves the PC and what has been tried",
+        "g_sicurezza_url": "https://github.com/digitARTI/Grillo/blob/main/docs/safety-and-testing.md",
         "g_fa_h": "What it does",
         "g_fa": [("Reads the screen", "Windows, buttons, fields and web pages, as you move with the keyboard. It echoes letters and words as you type, and uses OCR for text a program doesn't expose."),
                  ("Does what you ask out loud", "Opens programs and folders, finds files, sets a timer, describes the screen. Before a risky action, such as sending a message, it waits for you to confirm."),
@@ -385,6 +389,7 @@ def pagina_grillo(l, release):
       <h2>{t["g_stato_h"]}</h2>
       <div>
         <p>{t["g_stato"]}</p>
+        <p><a href="{t["g_sicurezza_url"]}">{t["g_sicurezza"]}</a></p>
         <p><a href="https://github.com/digitARTI/Grillo/issues">{t["g_segnala"]}</a></p>
       </div>
     </section>"""
